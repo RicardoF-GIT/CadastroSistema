@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Cadastro de Alunos - Unialfa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Cadastro de Alunos</h1>
+        <p>Centro Universitário Alfa - Unialfa</p>
+    </header>
+    
+    <nav>
+        <button class="tab-button active" onclick="showTab('cadastro')">Cadastro</button>
+        <button class="tab-button" onclick="showTab('listagem')">Listagem</button>
+        <button class="tab-button" onclick="showTab('informacoes')">Informações</button>
+    </nav>
+    
+    <main>
+        <!-- Aba Cadastro -->
+        <section id="cadastro" class="tab-content active">
+            <h2>Cadastrar Novo Aluno</h2>
+            <form id="formCadastro">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" placeholder="Digite o nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="idade">Idade:</label>
+                    <input type="number" id="idade" placeholder="Digite a idade" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="turma">Turma:</label>
+                    <input type="text" id="turma" placeholder="Digite a turma" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" placeholder="Digite o e-mail" required>
+                </div>
+                <button type="submit" class="btn-primary">Cadastrar Aluno</button>
+            </form>
+        </section>
+        
+        <!-- Aba Listagem -->
+        <section id="listagem" class="tab-content">
+            <h2>Lista de Alunos Cadastrados</h2>
+            <table id="tabelaAlunos">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Idade</th>
+                        <th>Turma</th>
+                        <th>E-mail</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="corpoTabela">
+                    <!-- Alunos serão inseridos aqui -->
+                </tbody>
+            </table>
+            <p id="mensagemVazia">Nenhum aluno cadastrado ainda.</p>
+        </section>
+        
+        <!-- Aba Informações -->
+        <section id="informacoes" class="tab-content">
+            <h2>Sobre o Sistema</h2>
+            <p>Este sistema foi desenvolvido como parte de um projeto de Engenharia de Software para o Centro Universitário Alfa - Unialfa. Ele permite o gerenciamento básico de alunos, incluindo cadastro, listagem, edição e exclusão de dados.</p>
+            <ul>
+                <li><strong>Tecnologias:</strong> HTML, CSS, JavaScript (LocalStorage para persistência).</li>
+                <li><strong>Objetivo:</strong> Aplicar conceitos de engenharia de software de forma prática e acessível.</li>
+                <li><strong>Autores:</strong> Luiz Felipe Oliveira Mendes, Maxwell de Oliveira e Silva, Daniel Alves de Souza, Matheus Phelipe dos Santos Sampaio, Ricardo Ferreira dos Reis.</li>
+                <li><strong>Orientador:</strong> Professor Michel de Souza.</li>
+            </ul>
+            <p>Para mais detalhes, consulte o documento de planejamento do projeto.</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Centro Universitário Alfa - Unialfa. Todos os direitos reservados.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
